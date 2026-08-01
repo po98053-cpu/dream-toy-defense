@@ -1,0 +1,20 @@
+{
+  "name": "dream-toy-defense",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "꿈지킴이 (Dream Toy Defense) - Baby room toy tower defense",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "^3.88.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.2"
+  }
+}
